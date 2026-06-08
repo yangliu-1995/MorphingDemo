@@ -1,0 +1,45 @@
+# ==========================================
+# Xcode / Swift / iOS / macOS .gitignore
+# ==========================================
+
+# Xcode user-specific settings (should not be shared)
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserdatad
+DerivedData/
+.swiftpm/xcode/
+
+# Xcode auto-generated configuration and cache
+.xcworkspace/xcshareddata/WorkspaceSettings.xcworkspace
+.xcodeproj/project.xcworkspace/
+    
+# Playgrounds cache
+timeline.xctimeline
+playground.xcworkspace
+
+# Security and local signing codes (never commit secrets)
+*.xcent
+*.xccheckout
+*.plugins
+
+# ==========================================
+# macOS System Files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# ==========================================
+# CI/CD and Automation Tools (e.g. Fastlane)
+# ==========================================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# ==========================================
+# Local Log and Temporary Files
+# ==========================================
+*.log
